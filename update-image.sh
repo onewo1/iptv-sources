@@ -1,0 +1,13 @@
+#!/bin/sh
+
+# 定时构建命令
+docker stop iptv-sources && docker rm iptv-sources && docker pull vanke3/iptv-sources:latest && docker run --name iptv-sources -p 3000:8080 -d vanke3/iptv-sources:latest
+
+# 获取历史版本
+UNUSED_IMAGES=$(docker images -q vanke3/iptv-sources --filter "dangling=true")
+
+# 删除历史版本
+if [ -n "$UNUSED_IMAGES" ];
+then
+docker rmi $UNUSED_IMAGES
+fi
