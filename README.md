@@ -2,11 +2,7 @@
 
 Autoupdate iptv sources
 
-[![Docker Build](https://img.shields.io/docker/automated/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Version](https://img.shields.io/docker/v/vanke3/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Image](https://img.shields.io/docker/image-size/vanke3/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Pulls](https://img.shields.io/docker/pulls/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Stars](https://img.shields.io/docker/stars/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
+GitHub: [onewo1/iptv-sources](https://github.com/onewo1/iptv-sources)
 
 Join discord: [![Discord](https://discord.badge.ibert.me/api/server/betxHcsTqa)](https://discord.gg/betxHcsTqa)
 
@@ -27,46 +23,58 @@ EPG Sources are from:
 - [112114.xyz](https://diyp1.112114.xyz)
 - [epg.51zmt.top:8000](http://epg.51zmt.top:8000/)
 
+## Matrix
+
+You can also use the services provided by Mirror Sites Matrix! See <https://m3u.vdu.us.kg> for more.
+
+| HTTP Protocol | URL | Auto-update Frequence | Latest Updated | IDC | Provider |
+| ------------- | --- | --------------------- | --- | --- | -------- |
+| https | <https://iptv.b2og.com> | per 2h | Get Updated Failed: **Forbidden** | 腾讯云 | [GrandDuke1106](https://github.com/GrandDuke1106) |
+| https | <https://iptv.helima.net> | per 2.5h | Get Updated Failed: **TypeError: fetch failed** | Oracle | [DobySAMA](https://github.com/DobySAMA) |
+| https | <https://m3u.002397.xyz> | per 2h | Get Updated Failed: **<none>** | CloudFlare Tunnel | [Eternal-Future](https://github.com/Eternal-Future) |
+| https | <https://iptv.002397.xyz> | per 2h | Get Updated Failed: **<none>** | Amazon | [Eternal-Future](https://github.com/Eternal-Future) |
+
+## Channel
+
+| channel | url | list | count | isRollback |
+| ------- | --- | ---- | ----- | ---------- |
+| fanmingming/live ipv6 | [fmml_ipv6.m3u](/fmml_ipv6.m3u) <br> [fmml_ipv6.txt](/txt/fmml_ipv6.txt) | [List for fanmingming/live ipv6](/list/fmml_ipv6.list) | update failed | ✅ |
+| fanmingming/live itv | [fmml_itv.m3u](/fmml_itv.m3u) <br> [fmml_itv.txt](/txt/fmml_itv.txt) | [List for fanmingming/live itv](/list/fmml_itv.list) | update failed | ✅ |
+| fanmingming/live index | [fmml_index.m3u](/fmml_index.m3u) <br> [fmml_index.txt](/txt/fmml_index.txt) | [List for fanmingming/live index](/list/fmml_index.list) | update failed | ✅ |
+| YueChan-Live IPTV | [ycl_iptv.m3u](/ycl_iptv.m3u) <br> [ycl_iptv.txt](/txt/ycl_iptv.txt) | [List for YueChan-Live IPTV](/list/ycl_iptv.list) | update failed | ✅ |
+| cymz6/AutoIPTV-Hotel lives | [cymz6_lives.m3u](/cymz6_lives.m3u) <br> [cymz6_lives.txt](/txt/cymz6_lives.txt) | [List for cymz6/AutoIPTV-Hotel lives](/list/cymz6_lives.list) | update failed | ✅ |
+| YanG-1989 Gather | [y_g.m3u](/y_g.m3u) <br> [y_g.txt](/txt/y_g.txt) | [List for YanG-1989 Gather](/list/y_g.list) | update failed | ✅ |
+| joevess/IPTV home | [j_home.m3u](/j_home.m3u) <br> [j_home.txt](/txt/j_home.txt) | [List for joevess/IPTV home](/list/j_home.list) | update failed | ✅ |
+| joevess/IPTV iptv | [j_iptv.m3u](/j_iptv.m3u) <br> [j_iptv.txt](/txt/j_iptv.txt) | [List for joevess/IPTV iptv](/list/j_iptv.list) | update failed | ✅ |
+| iptv.org All | [o_all.m3u](/o_all.m3u) <br> [o_all.txt](/txt/o_all.txt) | [List for iptv.org All](/list/o_all.list) | update failed | ✅ |
+| iptv.org China | [o_cn.m3u](/o_cn.m3u) <br> [o_cn.txt](/txt/o_cn.txt) | [List for iptv.org China](/list/o_cn.list) | update failed | ✅ |
+| iptv.org stream China | [o_s_cn.m3u](/o_s_cn.m3u) <br> [o_s_cn.txt](/txt/o_s_cn.txt) | [List for iptv.org stream China](/list/o_s_cn.list) | update failed | ✅ |
+| iptv.org stream China 112114 | [o_s_cn_112114.m3u](/o_s_cn_112114.m3u) <br> [o_s_cn_112114.txt](/txt/o_s_cn_112114.txt) | [List for iptv.org stream China 112114](/list/o_s_cn_112114.list) | update failed | ✅ |
+| iptv.org stream China CCTV | [o_s_cn_cctv.m3u](/o_s_cn_cctv.m3u) <br> [o_s_cn_cctv.txt](/txt/o_s_cn_cctv.txt) | [List for iptv.org stream China CCTV](/list/o_s_cn_cctv.list) | update failed | ✅ |
+| iptv.org stream China CGTN | [o_s_cn_cgtn.m3u](/o_s_cn_cgtn.m3u) <br> [o_s_cn_cgtn.txt](/txt/o_s_cn_cgtn.txt) | [List for iptv.org stream China CGTN](/list/o_s_cn_cgtn.list) | update failed | ✅ |
+| epg.pw China | [cn.m3u](/cn.m3u) <br> [cn.txt](/txt/cn.txt) | [List for epg.pw China](/list/cn.list) | 147 | - |
+| epg.pw China National | [cn_n.m3u](/cn_n.m3u) <br> [cn_n.txt](/txt/cn_n.txt) | [List for epg.pw China National](/list/cn_n.list) | 8 | - |
+| epg.pw China Country | [cn_c.m3u](/cn_c.m3u) <br> [cn_c.txt](/txt/cn_c.txt) | [List for epg.pw China Country](/list/cn_c.list) | 104 | - |
+| epg.pw China Province | [cn_p.m3u](/cn_p.m3u) <br> [cn_p.txt](/txt/cn_p.txt) | [List for epg.pw China Province](/list/cn_p.list) | 34 | - |
+| epg.pw All | [all.m3u](/all.m3u) <br> [all.txt](/txt/all.txt) | [List for epg.pw All](/list/all.list) | 773 | - |
+| qwerttvv/Beijing-IPTV IPTV Unicom | [q_bj_iptv_unicom.m3u](/q_bj_iptv_unicom.m3u) <br> [q_bj_iptv_unicom.txt](/txt/q_bj_iptv_unicom.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom](/list/q_bj_iptv_unicom.list) | update failed | ✅ |
+| qwerttvv/Beijing-IPTV IPTV Unicom Multicast | [q_bj_iptv_unicom_m.m3u](/q_bj_iptv_unicom_m.m3u) <br> [q_bj_iptv_unicom_m.txt](/txt/q_bj_iptv_unicom_m.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom Multicast](/list/q_bj_iptv_unicom_m.list) | update failed | ✅ |
+| qwerttvv/Beijing-IPTV IPTV Mobile | [q_bj_iptv_mobile.m3u](/q_bj_iptv_mobile.m3u) <br> [q_bj_iptv_mobile.txt](/txt/q_bj_iptv_mobile.txt) | [List for qwerttvv/Beijing-IPTV IPTV Mobile](/list/q_bj_iptv_mobile.list) | update failed | ✅ |
+| qwerttvv/Beijing-IPTV IPTV Mobile Multicast | [q_bj_iptv_mobile_m.m3u](/q_bj_iptv_mobile_m.m3u) <br> [q_bj_iptv_mobile_m.txt](/txt/q_bj_iptv_mobile_m.txt) | [List for qwerttvv/Beijing-IPTV IPTV Mobile Multicast](/list/q_bj_iptv_mobile_m.list) | update failed | ✅ |
+
+## EPG
+
+| epg | url | isRollback |
+| --- | --- | ---------- |
+| 112114.xyz | [112114_xyz.xml](/epg/112114_xyz.xml) | - |
+| fanmingming/live | [fmml.xml](/epg/fmml.xml) | update failed |
+| 51zmt.top | [51zmt.xml](/epg/51zmt.xml) | - |
+| 51zmt.top cc | [51zmt_cc.xml](/epg/51zmt_cc.xml) | update failed |
+| 51zmt.top difang | [51zmt_df.xml](/epg/51zmt_df.xml) | update failed |
+
+Updated at **Wed Dec 16 2026 16:46:47 GMT+0000 (Coordinated Universal Time)**
+
 See <https://m3u.vdu.us.kg> to get more.
-
-## Deploy by yourself
-
-- [How to deploy with GitHub Pages](https://github.com/onewo1/iptv-sources/discussions/35)
-- [How to deploy with docker](https://github.com/onewo1/iptv-sources/discussions/36)
-- [How to deploy with nodejs](https://github.com/onewo1/iptv-sources/discussions/37)
-
-## Supported Environment Variables
-
-```shell
-# add custom rollback urls, default is empty
-# ROLLBACK_URLS=https://xxxx.xxx.com
-
-# close source proxy, default is false
-# CLOSE_SOURCE_PROXY=true
-
-# add custom github raw source proxy url
-# The custom proxy service you configured MUST supports the request urls, like `${CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL}/https://raw.githubusercontent.com/xxx/xxx`
-# If you want to deploy the ghproxy by yourself, see https://github.com/hunshcn/gh-proxy
-# CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL=https://ghp.ci/
-
-# enable iptv checker, default is false
-# ENABLE_IPTV_CHECKER=true
-
-# add iptv checker url, default is empty
-# IPTV_CHECKER_URL=http://[::1]:8081
-```
-
-## Q&A
-
-- [How to close the github raw content proxy](https://github.com/onewo1/iptv-sources/discussions/38)
-- [How to set the custom github raw source proxy url](https://github.com/onewo1/iptv-sources/discussions/39)
-- [How to use `iptv-checker` feature](https://github.com/onewo1/iptv-sources/discussions/40)
-- [How to add your own rollback urls](https://github.com/onewo1/iptv-sources/discussions/41)
-- [How to create custom sources based on the upstream](https://github.com/onewo1/iptv-sources/discussions/68)
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=onewo1/iptv-sources&type=Date)](https://star-history.com/#onewo1/iptv-sources&Date)
 
 ## LICENSE
 
