@@ -9,3 +9,13 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 5
+    ignore:
+      # 大版本跳跃容易破坏 tsup 构建，只跟随 patch / minor
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # rollup 通过 resolutions 固定为 wasm-node 版本，跟 tsup 强绑定
+      - dependency-name: "@rollup/wasm-node"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
