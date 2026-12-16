@@ -41,18 +41,18 @@ export const sites_matrix: TREADMEMirrorSitesMatrix = [
     },
 ]
 export const get_custom_url = () =>
-    !!process.env.CUSTOM_URL ? process.env.CUSTOM_URL : "https://m3u.ibert.me"
+    !!process.env.CUSTOM_URL ? process.env.CUSTOM_URL : "https://m3u.vdu.us.kg"
 
 export const get_rollback_urls = () => {
     const matrix_url = sites_matrix.map((m) => m.url)
 
     if (!process.env.ROLLBACK_URLS) {
-        return ["https://m3u.ibert.me", ...matrix_url]
+        return ["https://m3u.vdu.us.kg", ...matrix_url]
     }
 
     return process.env.ROLLBACK_URLS.split(",")
         .map((url) => url.trim())
-        .concat(["https://m3u.ibert.me", ...matrix_url])
+        .concat(["https://m3u.vdu.us.kg", ...matrix_url])
 }
 
 export const get_github_raw_proxy_url = () => {

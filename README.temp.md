@@ -25,7 +25,7 @@ EPG Sources are from:
 
 ## Matrix
 
-You can also use the services provided by Mirror Sites Matrix! See <https://m3u.ibert.me> for more.
+You can also use the services provided by Mirror Sites Matrix! See <https://m3u.vdu.us.kg> for more.
 
 <!-- matrix_here -->
 ## Channel
@@ -40,7 +40,7 @@ You can also use the services provided by Mirror Sites Matrix! See <https://m3u.
 | --- | --- | ---------- |
 <!-- epgs_here -->
 
-See <https://m3u.ibert.me> to get more.
+See <https://m3u.vdu.us.kg> to get more.
 
 ## LICENSE
 
