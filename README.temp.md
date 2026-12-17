@@ -2,7 +2,7 @@
 
 Autoupdate iptv sources
 
-GitHub: [onewo1/iptv-sources](https://github.com/onewo1/iptv-sources)
+GitHub: [vankeops/iptv-sources](https://github.com/vankeops/iptv-sources)
 
 Join discord: [![Discord](https://discord.badge.ibert.me/api/server/betxHcsTqa)](https://discord.gg/betxHcsTqa)
 

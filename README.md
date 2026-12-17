@@ -2,11 +2,11 @@
 
 Autoupdate iptv sources
 
-[![Docker Build](https://img.shields.io/docker/automated/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Version](https://img.shields.io/docker/v/vanke3/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Image](https://img.shields.io/docker/image-size/vanke3/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Pulls](https://img.shields.io/docker/pulls/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
-[![Docker Stars](https://img.shields.io/docker/stars/vanke3/iptv-sources?style=flat-square)](https://hub.docker.com/r/vanke3/iptv-sources)
+[![Docker Build](https://img.shields.io/docker/automated/vankeops/iptv-sources?style=flat-square)](https://hub.docker.com/r/vankeops/iptv-sources)
+[![Docker Version](https://img.shields.io/docker/v/vankeops/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vankeops/iptv-sources)
+[![Docker Image](https://img.shields.io/docker/image-size/vankeops/iptv-sources/latest?style=flat-square)](https://hub.docker.com/r/vankeops/iptv-sources)
+[![Docker Pulls](https://img.shields.io/docker/pulls/vankeops/iptv-sources?style=flat-square)](https://hub.docker.com/r/vankeops/iptv-sources)
+[![Docker Stars](https://img.shields.io/docker/stars/vankeops/iptv-sources?style=flat-square)](https://hub.docker.com/r/vankeops/iptv-sources)
 
 Join discord: [![Discord](https://discord.badge.ibert.me/api/server/betxHcsTqa)](https://discord.gg/betxHcsTqa)
 
@@ -31,9 +31,9 @@ See <https://m3u.vdu.us.kg> to get more.
 
 ## Deploy by yourself
 
-- [How to deploy with GitHub Pages](https://github.com/onewo1/iptv-sources/discussions/35)
-- [How to deploy with docker](https://github.com/onewo1/iptv-sources/discussions/36)
-- [How to deploy with nodejs](https://github.com/onewo1/iptv-sources/discussions/37)
+- [How to deploy with GitHub Pages](https://github.com/vankeops/iptv-sources/discussions/35)
+- [How to deploy with docker](https://github.com/vankeops/iptv-sources/discussions/36)
+- [How to deploy with nodejs](https://github.com/vankeops/iptv-sources/discussions/37)
 
 ## Supported Environment Variables
 
@@ -58,15 +58,15 @@ See <https://m3u.vdu.us.kg> to get more.
 
 ## Q&A
 
-- [How to close the github raw content proxy](https://github.com/onewo1/iptv-sources/discussions/38)
-- [How to set the custom github raw source proxy url](https://github.com/onewo1/iptv-sources/discussions/39)
-- [How to use `iptv-checker` feature](https://github.com/onewo1/iptv-sources/discussions/40)
-- [How to add your own rollback urls](https://github.com/onewo1/iptv-sources/discussions/41)
-- [How to create custom sources based on the upstream](https://github.com/onewo1/iptv-sources/discussions/68)
+- [How to close the github raw content proxy](https://github.com/vankeops/iptv-sources/discussions/38)
+- [How to set the custom github raw source proxy url](https://github.com/vankeops/iptv-sources/discussions/39)
+- [How to use `iptv-checker` feature](https://github.com/vankeops/iptv-sources/discussions/40)
+- [How to add your own rollback urls](https://github.com/vankeops/iptv-sources/discussions/41)
+- [How to create custom sources based on the upstream](https://github.com/vankeops/iptv-sources/discussions/68)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=onewo1/iptv-sources&type=Date)](https://star-history.com/#onewo1/iptv-sources&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=vankeops/iptv-sources&type=Date)](https://star-history.com/#vankeops/iptv-sources&Date)
 
 ## LICENSE
 
